@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Partha Dhar</title>
-<meta name="description" content="Backend and platform engineer in Kolkata, working since 2013, mostly on production systems that cannot be taken down.">
+<meta name="description" content="Technical Solution Architect in Kolkata, backend and platform engineer, working since 2012.">
 <meta name="author" content="Partha Dhar">
 <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
@@ -18,7 +18,7 @@ html { background: #e9ebee; }
 body { margin: 0; padding: 24px 12px; font-family: Carlito, Calibri, "Liberation Sans", Arial, sans-serif; font-size: 15px; line-height: 1.5; color: #222; }
 a { color: #1f2d4a; text-decoration: underline; text-decoration-color: #7f8ca3; text-underline-offset: 2px; }
 a:hover, a:focus { text-decoration-color: currentColor; }
-h1, h2, h3, p, ul { margin: 0; }
+h1, h2, h3, h4, p, ul { margin: 0; }
 ul { padding-left: 18px; }
 li { margin-bottom: 6px; }
 
@@ -38,23 +38,27 @@ li { margin-bottom: 6px; }
 .pills span { display: inline-block; font-size: 13px; padding: 1px 8px; margin: 0 4px 5px 0; border: 1px solid #5c6b8f; border-radius: 9px; color: #e6e9ef; }
 .main .pills span { border-color: #9aa5b8; color: #1f2d4a; background: #f6f7f9; }
 .deg { font-weight: 700; margin-top: 6px; }
-.yr { opacity: .75; font-size: 13.5px; }
+.yr { color: #b9c3d6; font-size: 13.5px; white-space: nowrap; }
+.keep { margin-top: 20px; }
 
 .name { font-size: 34px; font-weight: 700; letter-spacing: .5px; line-height: 1.05; color: #1f2d4a; text-transform: uppercase; }
 .tag { font-size: 17px; margin-top: 6px; }
 .sub { font-size: 14px; color: #555; margin-bottom: 4px; }
 .main p { margin-bottom: 8px; }
-.row { display: flex; justify-content: space-between; align-items: baseline; margin-top: 14px; }
+.row { display: flex; flex-wrap: wrap; column-gap: 12px; align-items: baseline; margin-top: 14px; }
 .row h3 { font-size: 17px; color: #1f2d4a; }
-.row .d { font-size: 14px; color: #666; white-space: nowrap; margin-left: 12px; }
-.org { font-size: 14px; color: #555; margin-bottom: 6px; }
+.row .d { font-size: 14px; color: #666; white-space: nowrap; }
+.step { margin-top: 2px; }
+.step h3, .free h3 { font-size: 15px; }
+.free { margin-top: 8px; }
+.job { margin-top: 4px; }
+.main .grp { color: #1f2d4a; margin: 12px 0 5px; }
 
 @media screen and (max-width: 720px) {
   body { padding: 0; }
   .cv { flex-direction: column; box-shadow: none; }
   .side, .main { flex: 0 0 auto; width: 100%; padding: 24px 18px; }
-  .row { display: block; }
-  .row .d { display: block; margin: 0; }
+  .main { order: -1; }
 }
 
 @media print {
@@ -78,11 +82,18 @@ li { margin-bottom: 6px; }
   .photo { width: 90px; height: 90px; }
   .name { font-size: 24pt; }
   .tag { font-size: 13pt; }
-  .sub, .org, .row .d { font-size: 10pt; }
+  .sub, .row .d { font-size: 10pt; }
   .row h3 { font-size: 12pt; }
+  .step { margin-top: 1pt; }
+  .step h3, .free h3 { font-size: 10.5pt; }
+  .free { margin-top: 3pt; }
+  .job { margin-top: 2pt; }
+  .main .grp { margin: 6pt 0 2pt; font-size: 10pt; }
+  .keep { margin-top: 0; padding-top: 11pt; }
+  .yr { color: #555; }
   .grp, .pills span, .yr { font-size: 9.5pt; }
-  .row, .org, .deg, .pills, .side p, .main li { break-inside: avoid; }
-  .lbl, .row { break-after: avoid; }
+  .row, .keep, .deg, .pills, .side p, .main li { break-inside: avoid; }
+  .lbl, .row, .grp { break-after: avoid; }
   .no-print { display: none; }
 }
 </style>
@@ -101,24 +112,32 @@ li { margin-bottom: 6px; }
     <p class="no-print"><a href="dl/Partha-Dhar-CV.pdf">Download PDF</a></p>
 
     <h2 class="lbl">Skills and tools</h2>
+    <p class="grp">Architecture</p>
+    <p class="pills"><span>Feasibility studies</span><span>Estimates</span><span>System design</span><span>Technical audits</span><span>Data migrations</span></p>
     <p class="grp">Languages and frameworks</p>
-    <p class="pills"><span>Python</span><span>PHP / Laravel</span><span>Node.js</span><span>TypeScript</span><span>Bash</span><span>Solidity</span></p>
+    <p class="pills"><span>PHP / Laravel</span><span>Node.js</span><span>Python</span><span>TypeScript / React</span><span>Bash</span><span>Solidity / Web3</span></p>
     <p class="grp">Cloud and delivery</p>
-    <p class="pills"><span>AWS</span><span>Docker</span><span>GitLab CI</span><span>GitHub Actions</span><span>nginx</span><span>Apache</span><span>systemd</span></p>
-    <p class="grp">Data</p>
-    <p class="pills"><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>DuckDB</span><span>Redis</span><span>MongoDB</span></p>
+    <p class="pills"><span>AWS (Lambda, RDS, SES)</span><span>SAM / CloudFormation</span><span>Docker</span><span>GitLab server, CI/CD</span><span>GitHub Actions</span><span>nginx</span><span>Apache</span><span>Linux / systemd</span></p>
+    <p class="grp">Data and search</p>
+    <p class="pills"><span>MySQL / MariaDB</span><span>PostgreSQL</span><span>SQLite</span><span>DuckDB</span><span>Redis</span><span>MongoDB</span><span>Apache Solr</span></p>
     <p class="grp">Security and quality</p>
-    <p class="pills"><span>SonarQube</span><span>opengrep</span><span>grype</span><span>trivy</span><span>fail2ban</span><span>iptables / ipset</span></p>
+    <p class="pills"><span>SonarQube</span><span>opengrep</span><span>grype</span><span>trivy</span><span>iptables / ipset</span></p>
 
+    <div class="keep">
     <h2 class="lbl">Education</h2>
     <p class="deg">BTech, Computer Science and Engineering</p>
     <p>B. P. Poddar Institute of Management and Technology <span class="yr">2009 - 2012</span></p>
     <p class="deg">Diploma, Computer Science and Technology</p>
     <p>Bengal Institute of Technology, Katwa <span class="yr">2005 - 2008</span></p>
+    </div>
 
     <h2 class="lbl">Award</h2>
     <p class="deg">Excellence in Customer Service</p>
     <p>Brainium Information Technologies, 2018-19</p>
+
+    <h2 class="lbl">Community</h2>
+    <p class="deg">OWASP Kolkata chapter</p>
+    <p>Member, and speaker at two of its meetings</p>
 
     <h2 class="lbl">Languages</h2>
     <p>Bengali (native)</p>
@@ -131,42 +150,64 @@ li { margin-bottom: 6px; }
 
   <section class="main">
     <h1 class="name">Partha Dhar</h1>
-    <p class="tag">Backend and platform engineer</p>
-    <p class="sub">Senior Software Developer, Technical Solution Architect remit since 2025</p>
+    <p class="tag">Technical Solution Architect</p>
+    <p class="sub">Backend and platform engineer, working since 2012</p>
 
     <h2 class="lbl">Summary</h2>
-    <p>Backend and platform engineer, working since 2013, mostly on production systems that cannot be taken down. At Brainium Information Technologies since May 2016, today as Senior Software Developer with a Technical Solution Architect remit since 2025: feasibility analysis, risk registers, stack recommendations, schema design and cloud cost estimation.</p>
-    <p>Built cryptocurrency exchange infrastructure handling real money, with BTC, ETH and TRON full nodes operated in production. Helped modernise, step by step, a legacy AWS and ColdFusion estate whose database holds records back to 1994. Owned a serverless invoice pipeline end to end (51 of 52 commits) and set up self-hosted code-quality scanning for the team.</p>
-    <p>By late 2022, I had written the backend for 4 business applications, 11 Node.js and MongoDB microservices and 5 Web3 services, set up CI/CD and Docker automation for 2 organisations, and managed 15+ VPS, 2 AWS accounts and 1 dedicated server. I try to end an audit with its limits: what I did not check, and which of my earlier conclusions turned out to be wrong.</p>
+    <p>Solution architect who still builds and runs production systems: Laravel, Node.js and Python, on AWS and Linux. At Brainium Information Technologies since May 2016; since December 2024 I have assessed, estimated, designed or reviewed about 25 client projects.</p>
+    <p>Run a serverless invoice pipeline in production, fed by two providers. Built cryptocurrency exchange infrastructure handling real money. Helped modernise a legacy AWS and ColdFusion estate with records back to 1994. Set up the company's GitLab.</p>
 
     <h2 class="lbl">Experience</h2>
-    <div class="row"><h3>Senior Software Developer</h3><span class="d">May 2016 - Present</span></div>
-    <p class="org">Brainium Information Technologies Pvt. Ltd., Kolkata. Technical Solution Architect remit since 2025.</p>
-    <ul>
-      <li>Operated a legacy AWS and ColdFusion estate whose Aurora MySQL database holds records back to 1994, with no test suite: staged deployment with a rollback path built on top of production, production access read-only by default, mail relayed through SES, Fail2Ban and iptables hardening. (2023 - 2026)</li>
-      <li>Diagnosed a production incident on that estate in which an autonomous blocking tool merged two flagged addresses into a /16 and dropped a search crawler's entire published range, discarding hundreds of thousands of crawler packets while tens of thousands of verified crawler ranges sat unread in its database. Implemented a mandatory interlock that tests range overlap before every kernel-affecting firewall write, and restricted the authoritative allowlist to feeds published by the crawler operators themselves. (2026)</li>
-      <li>Author of 51 of the 52 commits of a serverless invoice ingestion pipeline on AWS Lambda, SAM and EventBridge: format-aware UBL extraction, 48 gated migrations behind a snapshot, a read-only preflight and a verify step, keyset-cursor chunked ETL inside the 900 s Lambda limit, and upserts that never overwrite a human edit. 15,244 invoices re-transformed; 21.9 GiB of duplicated JSON identified in a 26.2 GiB database. Live in production for its first provider. (2026)</li>
-      <li>Set up code-quality scanning for the team: self-hosted SonarQube Community with a curated plugin set, GitLab CI scan jobs in three repositories (late 2024), and a 402-line Python bridge that files findings back as labelled, de-duplicated GitLab issues.</li>
-      <li>Second committer on three public interfaces of a Uniswap-V2-style multi-chain AMM across TRON, BitTorrent Chain and BSC: 146 commits and 8 merged pull requests from the organisation's first week, per-chain router and factory wiring and CREATE2 init-code hashes, deploy workflows to Vercel and Heroku. Live since 2022. (2022 - 2023)</li>
-      <li>Built cryptocurrency exchange infrastructure handling real money: installed and operated Bitcoin, Ethereum and TRON full nodes in production, Node.js bridge APIs for deposits and withdrawals to blockchain wallets, a WebSocket order-allocation server, and 2FA and JWT on the user side.</li>
-    </ul>
-    <p>Earlier product work, 2016 to 2023: a cryptocurrency trading-bot platform across two generations, Laravel first and then Node.js with a Dockerised Python exchange connector, where I wrote the at-rest encryption module holding users' own exchange API keys and read subscription tier from an on-chain NFT balance; a token presale back office; a job portal issuing a wildcard subdomain per recruiter; a device trade-in integration over partner APIs and headless browsers; a gaming portal fed by WebSocket balance updates; and a ride-hailing backend on Socket.IO.</p>
-    <p class="pills"><span>Laravel</span><span>Node.js</span><span>Python</span><span>TypeScript / React</span><span>MySQL / PostgreSQL / MongoDB / Redis</span><span>AWS (Lambda, SAM, RDS, SES)</span><span>Docker</span><span>GitLab CI / GitHub Actions</span><span>SonarQube</span><span>Web3 / TRON / ETH</span><span>nginx / Apache / systemd</span></p>
+    <div class="row"><h3>Brainium Information Technologies Pvt. Ltd., Kolkata</h3><span class="d">May 2016 - Present</span></div>
+    <div class="row step"><h3>Technical Solution Architect</h3><span class="d">Dec 2024 - Present</span></div>
+    <div class="row step"><h3>Senior Software Developer</h3><span class="d">Nov 2021 - Dec 2024</span></div>
+    <div class="row step"><h3>Software Developer</h3><span class="d">2018 - Oct 2021</span></div>
+    <div class="row step"><h3>Web Developer</h3><span class="d">May 2016 - 2018</span></div>
 
-    <div class="row"><h3>Web Developer</h3><span class="d">Nov 2013 - May 2016</span></div>
-    <p class="org">Digimason Web Pvt. Ltd., Kolkata</p>
-    <p>PHP developer on six CodeIgniter applications, one e-commerce delivery across Magento, PrestaShop and OpenCart, WordPress builds, and operational ownership of two high-traffic magazine sites: self-taught PHP compilation, Apache load sharing and nightly deployments, because the sites needed it.</p>
-    <p class="pills"><span>CodeIgniter</span><span>WordPress</span><span>Magento / PrestaShop / OpenCart</span><span>Apache</span><span>MySQL</span></p>
+    <h4 class="grp">Architecture and lead work</h4>
+    <ul>
+      <li>Solution architect for about 25 client projects since December 2024: feasibility, estimates, cloud costs, stack and schema design or reviews, then help with blockers when asked. At least eight went from my estimate or design into development.</li>
+      <li>Technical lead of a home-services booking platform since October 2026 (Laravel, two Flutter apps; not launched yet): three features taken from estimate to test build, 570 tracked findings and requests closed, 3,320 passing backend tests, up from 166.</li>
+      <li>Mentor most of the company's backend developers; taught in-house classes in Laravel (2018), blockchain (2022) and Node.js (2023); wrote the Node.js test used for hiring.</li>
+      <li>Architecture work of 2026: led the assessment of a prospective client's crypto-exchange prototype (what to reuse, refactor or rebuild, target architecture, estimate of a first phase); designed the architecture of a telecom operator's feasibility-automation platform; co-designed that of a proposed learning platform for up to 500,000 users (my part: AWS).</li>
+      <li>Rehearsed moving a client platform to a new server, then called it off on evidence: my disk watcher logged 288 stalls there in 94 hours, the longest 81 s. (2026)</li>
+      <li>Audited two client platforms read-only in autumn 2026, three repositories each, checked nearly every finding again in a second pass, and wrote down what was not checked.</li>
+      <li>Most of my code is now written with an AI coding assistant: I decide what is built and approve larger designs first; on the backends I lead, I also decide what is released.</li>
+    </ul>
+
+    <h4 class="grp">Platforms built and run</h4>
+    <ul>
+      <li>Sole engineer of a serverless pipeline in production on AWS Lambda, SAM, EventBridge and RDS: fetches invoices from two providers every 10 minutes, reads three UBL formats and feeds the client's app; over 43,000 by the end of 2026. Found and loaded 4,159 that one provider held but the database did not. 55 migrations, the last 17 behind a snapshot.</li>
+      <li>Led the security baseline of a client's AWS account: 33 logged changes in five weeks of 2026, among them CloudTrail, GuardDuty, VPC flow logs, and alerts for backups and cost. Separated staging from production and moved server backups from twice a week to daily.</li>
+      <li>Set up the company's self-hosted GitLab and SonarQube (2021 - 2022) and still help run them. Added CI scans to three repositories and a Python bridge that files findings as issues (2024). Upgraded SonarQube in three steps with rehearsed rollback (2026).</li>
+      <li>Operated a legacy AWS and ColdFusion estate with Aurora MySQL records back to 1994: built staged deployment with rollback on top of production, kept access read-only by default, ran and tuned Apache Solr search, sent mail through SES. (2023 - 2026)</li>
+      <li>Diagnosed an incident there: an autonomous blocking tool merged flagged addresses into /16 ranges, ignored 25,286 known-good ranges in its database and dropped over 270,000 packets from search crawlers. Removed the blocks and the merge, deployed a check against the ranges the operators publish; access recovered. (2026)</li>
+      <li>Sole backend developer of two client products in Laravel: an exam platform whose server keeps the exam clock and gives a repeated submit the same score (deployed to production in August 2026, ahead of the client's teaching content), and a location-based services marketplace (100 API paths, 450 automated tests, on a test server).</li>
+      <li>Designed and built an email pipeline on Amazon SES, now in use: it checks addresses before sending and keeps bounces and complaints on a suppression list. (2025)</li>
+    </ul>
+
+    <h4 class="grp">Blockchain and earlier product work</h4>
+    <ul>
+      <li>Built cryptocurrency exchange infrastructure handling real money: ran Bitcoin, Ethereum and TRON full nodes, built Node.js bridge APIs for deposits and withdrawals, a WebSocket order-allocation server, 2FA and JWT for users. (about 2018 - 2021)</li>
+      <li>Worked on a trading-bot platform in two generations, Laravel, then Node.js and Python; wrote the encryption module for users' own exchange API keys. (2019 - 2023)</li>
+      <li>Co-developed three public front ends of a Uniswap-V2-style exchange on TRON, BitTorrent Chain and BSC: contract wiring, deployment. (2022 - 2023, still live)</li>
+      <li>Also 2016 - 2023: a token presale back office, a job portal, a ride-hailing backend on Socket.IO; by late 2022, in all, 4 business backends, 11 Node.js and MongoDB microservices, 5 Web3 services and CI/CD for 2 organisations. In 2024 worked with two US health insurers' FHIR and CDS Hooks test systems.</li>
+    </ul>
+
+    <div class="row"><h3>Digimason Web Pvt. Ltd., Kolkata</h3><span class="d">Nov 2013 - May 2016</span></div>
+    <div class="row step"><h3>Web Developer</h3></div>
+    <p class="job">PHP developer on six CodeIgniter applications, one e-commerce delivery across Magento, PrestaShop and OpenCart, and WordPress builds. Ran two high-traffic cricket news sites: self-taught PHP compilation, Apache load sharing, nightly deployments.</p>
+    <div class="row free"><h3>Freelance web developer</h3><span class="d">2012 - 2013</span></div>
 
     <h2 class="lbl">Selected personal work</h2>
     <ul>
-      <li><b><a href="https://github.com/ParthaDhar/listenbrainz-widget">listenbrainz-widget</a></b> - Self-hosted now-playing SVG cards for ListenBrainz, MIT. Display-privacy flags are bound to the token at issue time, so editing the URL cannot widen them. ETag plus a soft-refresh parameter to beat a proxy that cached the fallback art.</li>
-      <li><b>Audio_Quality_Profiling</b> - Audio library quality and duplicate scanner: Python, ffprobe, mutagen. A lossy codec at a high sample rate is an upsample: flagged at 0.9 confidence, score halved. Every scoring path returns its evidence, not a bare number. Ran clean on a 4,100-file library.</li>
-      <li><b><a href="https://github.com/partha-dhar/wb-electoral-data">wb-electoral-data</a></b> - Bulk text-recovery pipeline for deliberately garbled government PDFs. Text came out as shifted garbage until a character-identifier (CID) mapping was built to decode the embedded fonts. 7,936 PDFs downloaded and validated, extraction logged at about 7.6 s per PDF, cross-check API calls self-throttled to 2 req/s under a published 50 req/s limit.</li>
-      <li><b>Bengali audiobook pipeline</b> - Text-to-speech pipeline for a Bengali epic: 76 commits in 10 days, 7 h 30 min of narrated audio, about 210 hand-approved corrections, run under a 4-thread cap on a 6-vCPU VPS with no GPU.</li>
-      <li><b>Vehicle telemetry server</b> - OBD-II telemetry server with 714 tests on SQLite and MariaDB, built against a 26.7M-datapoint corpus. Measurement reversed the design: 0 of 25 recorded drives completed a 0-60 run.</li>
-      <li><b>Multi-scanner aggregation</b> - Patched an upstream multi-scanner aggregator (grype, trivy, snyk and osv-scanner into one SQLite store) with three fixes: ids shared with osv-scanner went from 0 to 92, and the Postgres queries work. A single scanner reporting zero is not evidence of safety; the product is the set of CVEs they disagree about.</li>
-      <li><b>A/B harness for an agent skill</b> - Three scenarios, two graded and one recorded as skipped, three runs per arm, six written assertions per scenario. Reported result: null, with cost deltas inside run-to-run variance.</li>
+      <li><b>Vehicle telemetry server</b> - my Laravel rewrite of an existing PHP server, live in Docker on my own VPS since September 2026, loaded with 892 earlier recorded sessions of my motorcycle (92.7 million readings); 782 tests on SQLite and MariaDB; a deployment goes back when the health check fails. When a ride lost more than half its readings, I traced it to a rate limit sized for live traffic and 206 database deadlocks that only a log showed.</li>
+      <li><b>Phone and watch app</b> - Kotlin, Android, Wear OS, in use on my own rides: one phone streams vehicle data to another, which raises alerts and feeds the watch. (2026)</li>
+      <li><b>Multi-scanner aggregation</b> - patched my copy of an open-source tool that merges four vulnerability scanners: on a Debian image, two went from 0 to 92 findings in common.</li>
+      <li><b>PDF text recovery</b> - decodes government PDFs whose fonts garble copied text: 7,936 files downloaded and checked, the 938 of five areas decoded. (2025)</li>
+      <li><b><a href="https://github.com/ParthaDhar/listenbrainz-widget">listenbrainz-widget</a></b> - self-hosted now-playing cards for ListenBrainz, MIT, live. Editing a card's address cannot make it show more than its token allows.</li>
+      <li><b>Bengali audiobook pipeline</b> - OCR text of a 1909 children's epic turned into about 7.5 hours of narrated audio on a laptop; a stopped run can be resumed. (2026)</li>
+      <li><b>Writing</b>, on my site - <a href="https://parthadhar.com/work/three-scanners/">two silent faults that kept one security scanner out of a comparison</a>, and <a href="https://parthadhar.com/writing/database-is-locked/">a clean-up script that can only delete what the archive holds</a>.</li>
     </ul>
   </section>
 </main>
